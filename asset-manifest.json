@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/robot-vacuum-landing/static/css/main.e6c13ad2.css",
+    "main.js": "/robot-vacuum-landing/static/js/main.686af56f.js",
+    "static/js/453.7af86b05.chunk.js": "/robot-vacuum-landing/static/js/453.7af86b05.chunk.js",
+    "index.html": "/robot-vacuum-landing/index.html",
+    "main.e6c13ad2.css.map": "/robot-vacuum-landing/static/css/main.e6c13ad2.css.map",
+    "main.686af56f.js.map": "/robot-vacuum-landing/static/js/main.686af56f.js.map",
+    "453.7af86b05.chunk.js.map": "/robot-vacuum-landing/static/js/453.7af86b05.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.686af56f.js"
+  ]
+}
